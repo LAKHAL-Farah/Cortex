@@ -29,7 +29,7 @@ qdrant-client==1.12.1
 # ~500MB-1GB and the first `pip install` to take a while.
 sentence-transformers==5.6.1
 # transformers >= 5.10.0 fixes CVE-2026-4372 / CVE-2026-5241 / CVE-2026-9856; pinned explicitly.
-transformers==5.10.4
+transformers==5.25.0
 # Grounded chat generation over the retrieved chunks above (adr-0005) --
 # ChatNVIDIA calls the hosted NVIDIA NIM endpoint, no model weights baked
 # into the image (unlike the embedding model).
